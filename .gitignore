@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Rider/JetBrains IDEs
+.idea/
+
+# Arquivos de configurações de usuário do ReSharper
+*.DotSettings.user
+
+# Arquivos de usuário do Visual Studio
+*.suo
+*.user
+
+# Arquivos binários de build
+bin/
+obj/
+
